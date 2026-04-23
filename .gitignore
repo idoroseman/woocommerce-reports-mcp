@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# WooCommerce site credentials (contains secrets)
+sites.json
+
+# Local SQLite cache (if WC_CACHE_DIR points inside the project)
+.cache/
+*.db
